@@ -2,6 +2,7 @@
 *.pem
 *.jks
 *.apk
+!Fireplace.apk
 *error-log.txt
 *feillogg.txt
 __pycache__/
