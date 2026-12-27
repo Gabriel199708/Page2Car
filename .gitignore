@@ -1,0 +1,9 @@
+# never upload signing keys
+*.pem
+*.jks
+*.apk
+*error-log.txt
+*feillogg.txt
+__pycache__/
+car-part/out/
+car-part/androidx/
